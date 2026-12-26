@@ -174,6 +174,7 @@ Jalankan notebook secara berurutan:
 ---
 
 ## 📁 Project Structure
+```
 imdb-sentiment-lstm-bert-UAP-Pembelajaran-Mesin/
 ├── .streamlit/
 │   └── config.toml
@@ -194,7 +195,7 @@ imdb-sentiment-lstm-bert-UAP-Pembelajaran-Mesin/
 ├── README.md
 ├── .gitignore
 └── LICENSE
----
+```
 
 ## 🛠️ Technologies Used
 
