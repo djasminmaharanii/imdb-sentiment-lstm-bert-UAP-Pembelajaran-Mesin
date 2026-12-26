@@ -1,0 +1,15 @@
+{
+  "total_rows": 50000,
+  "columns": [
+    "review",
+    "sentiment",
+    "word_count"
+  ],
+  "class_distribution": {
+    "positive": 25000,
+    "negative": 25000
+  },
+  "mean_word_count": 231.15694,
+  "max_word_count": 2470,
+  "min_word_count": 4
+}

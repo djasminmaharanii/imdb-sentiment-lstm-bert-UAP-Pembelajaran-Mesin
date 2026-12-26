@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+
+# Dataset (jangan di-commit, terlalu besar)
+data/
+
+# Model files (besar, di-commit terpisah atau via Git LFS)
+models/*.keras
+models/*.h5
+models/*.pt
+
+# Cache & temporary
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Environment
+.env
+models/bert_model/

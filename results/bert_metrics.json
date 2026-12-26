@@ -1,0 +1,9 @@
+{
+  "accuracy": 0.9294,
+  "precision": 0.916569654637175,
+  "recall": 0.9448,
+  "f1_score": 0.9304707504431751,
+  "val_accuracy": 0.9258,
+  "train_loss": 0.17099864833950995,
+  "train_time_minutes": 246.4
+}

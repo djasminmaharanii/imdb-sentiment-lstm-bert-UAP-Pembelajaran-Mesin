@@ -1,0 +1,21 @@
+PERBANDINGAN MODEL LSTM vs BERT
+================================
+
+LSTM (TensorFlow/Keras):
+- Accuracy : 0.8846
+- Precision: 0.8660
+- Recall   : 0.9100
+- F1-Score : 0.8875
+- Training : Full 40.000 data, ~6.5 menit di CPU
+
+BERT (PyTorch/HuggingFace):
+- Accuracy : 0.9294
+- Precision: 0.9166
+- Recall   : 0.9448
+- F1-Score : 0.9305
+- Training : Subset 20.000 data, ~4 jam di CPU (keterbatasan komputasi)
+
+Kesimpulan:
+- BERT unggul +4.48% accuracy dan +4.30% F1-Score
+- BERT dipilih sebagai model default untuk aplikasi web
+- LSTM tetap berguna sebagai model ringan/cepat
