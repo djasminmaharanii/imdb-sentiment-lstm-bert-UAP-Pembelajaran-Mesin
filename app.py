@@ -24,7 +24,7 @@ st.set_page_config(
 @st.cache_resource
 def load_bert():
     tokenizer = AutoTokenizer.from_pretrained('bert-base-uncased')
-    model = AutoModelForSequenceClassification.from_pretrained('models/bert_model')
+    model = AutoModelForSequenceClassification.from_pretrained('djasminmaharanii/imdb-bert-sentiment')
     model.eval()
     return tokenizer, model
 
