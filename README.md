@@ -101,14 +101,6 @@ bert-base-uncased (109M params, pretrained) -> Classification Head (2 classes)
 - **Trade-off:** BERT lebih berat (109M parameter, ~4 jam training di CPU) vs LSTM lebih ringan (~6.5 menit training di CPU)
 - **Model terbaik untuk deployment:** BERT (akurasi tertinggi)
 
-### Visualisasi
-
-- `results/model_performance_comparison.png` — Bar chart perbandingan metrik
-- `results/lstm_training_history.png` — Grafik training history LSTM
-- `results/lstm_confusion_matrix.png` — Confusion matrix LSTM
-- `results/bert_confusion_matrix.png` — Confusion matrix BERT
-- `results/class_distribution.png` — Distribusi kelas
-- `results/word_count_distribution.png` — Distribusi panjang ulasan
 
 ### Visualisasi Hasil
 
