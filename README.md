@@ -160,9 +160,8 @@ Jalankan notebook secara berurutan:
 
 ## 🌐 Live Demo
 
-**Public demo:** [IMDb Sentiment Analysis — Streamlit](https://imdb-sentiment-lstm-bert-uap-pembelajaran-mesin.streamlit.app)
+**Public demo:** [IMDb Sentiment Analysis — Streamlit](https://imdb-sentiment-lstm-bert-uap-pembelajaran-mesin-duukasand4vuqq.streamlit.app)
 
-> ⚠️ **Catatan:** Jika demo belum aktif, kemungkinan masih dalam proses deploy. Link akan diperbarui setelah deploy selesai.
 
 **Local demo:** `http://localhost:8501` (setelah menjalankan `streamlit run app.py`)
 
