@@ -6,6 +6,7 @@ data/
 
 # Model files (besar, di-commit terpisah atau via Git LFS)
 models/*.keras
+!models/lstm_model.keras
 models/*.h5
 models/*.pt
 
