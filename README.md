@@ -110,6 +110,20 @@ bert-base-uncased (109M params, pretrained) -> Classification Head (2 classes)
 - `results/class_distribution.png` — Distribusi kelas
 - `results/word_count_distribution.png` — Distribusi panjang ulasan
 
+### Visualisasi Hasil
+
+![Perbandingan Metrik LSTM vs BERT](results/model_performance_comparison.png)
+
+![Training History LSTM](results/lstm_training_history.png)
+
+![Confusion Matrix LSTM](results/lstm_confusion_matrix.png)
+
+![Confusion Matrix BERT](results/bert_confusion_matrix.png)
+
+![Distribusi Kelas](results/class_distribution.png)
+
+![Distribusi Panjang Ulasan](results/word_count_distribution.png)
+
 ---
 
 ## 🚀 Installation
